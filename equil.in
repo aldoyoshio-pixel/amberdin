@@ -1,0 +1,14 @@
+Equilibracion NPT 310K Suavecita
+ &cntrl
+  imin=0, ntx=5, irest=1,
+  nstlim=100000, dt=0.002,
+  ntpr=5000, ntwx=5000, ntwr=100000,
+  ntt=3, gamma_ln=2.0, temp0=310.0,
+  ntp=1, 
+  barostat=1, !   <---- si Usamos 2 es montecarlo, 1 es berendsen
+  pres0=1.01325,
+  taup=2.0, ! <------Relaja la presion mas lento, es decir cada 2.0ps
+  ntc=2, ntf=2, cut=8.0,
+  ntb=2, ig=-1,
+  ntr=1, restraintmask='!:WAT,Cl-,Na+', restraint_wt=1.0, ! <-- CAMBIO 3: Mantener unida la proteína mientras el agua se encoge
+ /

@@ -1,0 +1,14 @@
+source leaprc.protein.ff19SB
+source leaprc.gaff2 
+source leaprc.water.opc
+
+no_complex = loadpdb miprimeradina.pdb
+
+solvateOct no_complex OPCBOX 10.0
+
+addIonsRand no_complex Na+ 0
+addIonsRand no_complex Cl- 0
+addIonsRand no_complex Na+ 38 Cl- 38
+
+saveamberparm no_complex system.prmtop system.inpcrd
+quit

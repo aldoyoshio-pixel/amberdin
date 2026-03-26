@@ -1,0 +1,5 @@
+Minimizacion 2: Todo el sistema
+ &cntrl
+  imin=1, maxcyc=5000, ncyc=2500,
+  cut=8.0, ntb=1,
+ /

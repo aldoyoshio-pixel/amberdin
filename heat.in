@@ -1,0 +1,11 @@
+Calentamiento NVT Ultra Suave a prueba de explosiones
+ &cntrl
+  imin=0, ntx=1, irest=0,
+  nstlim=50000, dt=0.0005,  ! Medio femtosegundo (súper lento y seguro)
+  ntpr=1000, ntwx=1000, ntwr=50000,
+  ntt=3, gamma_ln=5.0,      ! Fricción alta: como calentar en miel en vez de agua
+  tempi=5.0, temp0=310.0,   ! Empezamos en 5K, nunca en 0 exacto
+  ntp=0, ntc=2, ntf=2, cut=8.0,
+  ntb=1, ig=-1,
+  ntr=1, restraintmask='!:WAT,Cl-,Na+', restraint_wt=5.0, ! Agarramos la proteína más fuerte
+ /
